@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OPERATION: ISLAND</title><link rel="stylesheet" href="style.css"><script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script src="https://sdk.crazygames.com/crazygames-sdk-v3.js"></script></head>
+<body><div id="game"></div><div id="vignette"></div>
+<div id="hud"><div class="topbar"><div class="brand"><span class="mark">✦</span><div><b>OPERATION: ISLAND</b><small>TACTICAL COMBAT ZONE</small></div></div><div class="status"><i></i> SYSTEM ONLINE <span id="players">1 / 2 OPERATORS</span></div></div>
+<div class="mission"><small>MISSION AREA // NORTH PACIFIC</small><h1>MILITARY ISLAND</h1><p>Secure the outpost. Stay alert, operator.</p></div>
+<div class="crosshair"><span></span><span></span></div><div class="bottomleft"><div class="health"><span>VITALS</span><div><i></i></div><b>100</b></div><div class="controls">W A S D <em>MOVE</em>　 MOUSE <em>AIM</em>　 CLICK <em>FIRE</em>　 SHIFT <em>SPRINT</em>　 ESC <em>UNLOCK</em></div></div>
+<div class="bottomright"><div class="ammo"><small>ASSAULT RIFLE</small><b>30 <span>/ 120</span></b></div><div class="mini-map"><div class="mapdot"></div><small>N</small></div></div>
+<div id="notice">CLICK TO DEPLOY</div></div>
+<div id="menu" class="overlay"><div class="panel"><div class="eyebrow">MULTIPLAYER FIELD TEST // BUILD 0.1</div><h1>OPERATION<br><strong>ISLAND</strong></h1><p class="sub">A tactical island combat prototype.</p><label>OPERATOR CALLSIGN</label><input id="callsign" maxlength="16" value="Operator"/><label>ROOM CODE</label><input id="room" maxlength="12" value="ISLAND-01"/><button id="deploy">DEPLOY TO ISLAND <span>→</span></button><div class="fine">BEST PLAYED ON DESKTOP · HEADPHONES RECOMMENDED</div></div></div>
+<div id="toast"></div><script src="client.js"></script></body></html>
